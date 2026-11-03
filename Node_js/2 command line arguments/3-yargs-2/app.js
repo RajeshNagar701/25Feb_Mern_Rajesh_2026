@@ -1,11 +1,25 @@
+/*
 
+
+yargs.command({
+    command: 'add',
+	builder:{
+		describe: 'Note title',
+        demandOption: true,
+        type: 'string'
+	}
+    handler: function () {
+        console.log('Adding a new note!')
+    }
+})
+
+
+
+*/
 
 
 
 const yargs = require('yargs')
-
-// Customize yargs version
-yargs.version('1.1.0')
 
 // Create add command  nodemon index.js Heading --title="Diwali" --body="50% Diwali Sale "
 yargs.command({

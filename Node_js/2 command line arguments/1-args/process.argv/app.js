@@ -1,29 +1,48 @@
 
 /*
+ Core Module (process)
+ 
+ process.argv
 
-The process.argv in node is used to access and interact with the command-line arguments. 
-It is an array that contains the command line arguments and helps user to 
-interact node app using CLI.
+We can take input from user using command line arguments (process.argv)
 
-This property returns an array containing the arguments passed to the process 
-when run in the command line.
+node app.js add 
 
-process.argv[0]: is the process execution path   node
-process.argv[1]: is the path for the js file.    myfile.txt 
-process.argv[2] and more: other items in the array are the additional arguments passed by the user.
+- process.argv is Global object like console 
+
+console.log(process.argv) 
+
+- so we can pass value from command line like what operation we want to perform 
+node app.js add
+
+           0    1     2    3       4     5
+cmd go : node app.js raj mahesh nikita nipun  // argument start with 0 index
+
+
 
 */
 // Importing the process module
-const process = require('process');  
-console.log(process.argv);
+//const process = require('process');  
 
-/*
-Run :node app.js abc xyz
-ans : abc,xyz 
-*/
-console.log(process.argv[2]);
+// Printing process.argv property value
+//console.log(process.argv);
 
-/*
-Run :node app.js abc xyz
-ans : abc 
-*/
+//const process = require('process');  
+//console.log(process.argv[2]);
+
+if(process.argv[2]=="Start")
+{
+	console.log("Project is Start");
+}
+else if(process.argv[2]=="Stop")
+{
+	console.log("Project is Stop");
+}
+else if(process.argv[2]=="Run")	
+{
+	console.log("Project is Running");
+}
+else
+{
+	console.log("Wrong Command");
+}	
