@@ -1,7 +1,8 @@
 /*
 
 Node.js File System (core Module fs )
-Node.js includes fs module to access physical file system. The fs module is responsible for all the asynchronous or synchronous file I/O operations.
+Node.js includes fs module to access physical file system. The fs module is responsible for 
+all the asynchronous or synchronous file I/O operations.
 
 Let's see some of the common I/O operation examples using fs module.
 

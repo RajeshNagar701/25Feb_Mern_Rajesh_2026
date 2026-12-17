@@ -24,10 +24,10 @@ const validator=require('validator');
 console.log(validator.isURL('https://www.tops-int.com/'))
 console.log(validator.isEmail('foo@bar.com'));
 
-// Importing module
+// Importing module cmd style color change 
 const chalk=require("chalk");
 
 // Printing the text   npm i chalk
-console.log(chalk.red("aayush"))
+console.log(chalk.blue("aayush"))
 console.log(chalk.red.underline("aayush"))
 console.log(chalk.red.underline.bold("GFG"))

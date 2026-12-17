@@ -25,4 +25,4 @@ http.createServer((req,resp)=>{
 	resp.write(JSON.stringify({name:"raj",age:31,mobile:"1234567891"})); // obj to json
 	resp.end();
 	
-}).listen(5000);
+}).listen(5000);  // =>localhost/5000
