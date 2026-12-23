@@ -6,8 +6,10 @@ const dirpath=path.join(__dirname,'public/demo')
 
 //create file in crud folder
 
-for(i=0;i<5;i++)
+const arr=["Mamta","Addeba","Abbass"];
+
+for(value of arr)
 {
-	fs.writeFileSync(`${dirpath}/hello${i}.txt`,"Some simple text in file")
+	fs.writeFileSync(`${dirpath}/${value}.txt`,`Hi....${value} welcome to tops technologies`);
 }
 

@@ -29,8 +29,8 @@ cmd go : node app.js raj mahesh nikita nipun  // argument start with 0 index
 
 //const process = require('process');  
 //console.log(process.argv[2]);
-
-if(process.argv[2]=="Start")
+                                //  0    1     2
+if(process.argv[2]=="Start")   // node app.js Start
 {
 	console.log("Project is Start");
 }

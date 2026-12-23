@@ -29,22 +29,22 @@ const dirPath= path.join(__dirname,'myDir/fruit');  // current crud folder path
 //create file &Write data in myDir folder
 
 
-
+/*
 fs.writeFileSync(`${dirPath}/apple.txt`,'this is a simple file with dir path',(err)=>{
 if(!err) { console.log("file is created"); }
 })
-
+*/
 
 
 
 // read
+
 /*
- 
  fs.readFile(`${dirPath}/apple.txt`,'utf8',(err,data)=>{
  console.log(data);
 })
-
 */
+
 
 // update
 
@@ -70,8 +70,8 @@ if(!err) console.log("file name is updated")
 
 // Delete 	
 
-/*
+
 fs.unlinkSync(`${dirPath}/fruit.txt`,(err)=>{
 if(!err) console.log("file is deleted")
 });
-*/
+

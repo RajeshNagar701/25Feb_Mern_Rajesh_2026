@@ -36,7 +36,7 @@ existing file. Example: Append File Content
 
 var fs = require('fs');
 
-fs.appendFile('testappend.txt', 'Hello World! raj', function (err) { 
+fs.appendFile('testappend.txt', 'adeeba , mamta ,abbass', function (err) { 
         if (err)
         console.log(err);
         else

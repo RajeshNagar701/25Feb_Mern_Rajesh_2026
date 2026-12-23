@@ -18,10 +18,8 @@ yargs.command({
 */
 
 
-
 const yargs = require('yargs')
-
-// Create add command  nodemon index.js Heading --title="Diwali" --body="50% Diwali Sale "
+// Create add command  : nodemon index.js Heading --title="Diwali" --body="50% Diwali Sale "
 yargs.command({
     command: 'Heading',
     describe: 'Add a new note',
@@ -62,6 +60,27 @@ yargs.command({
     },
     handler: function (argv) {
         console.log('sum of a & b are : ' + (argv.a+argv.b));
+    }
+})
+
+
+yargs.command({
+    command: 'minus',
+    describe: 'Add a new note',
+    builder: {  // arguments 
+        a: {
+            describe: 'Note title',
+            demandOption: true,
+            type: 'number'
+        },
+        b: {
+            describe: 'Note body',
+            demandOption: true,
+            type: 'number'
+        }
+    },
+    handler: function (argv) {
+        console.log('Substraction of a & b are : ' + (argv.a-argv.b));
     }
 })
 

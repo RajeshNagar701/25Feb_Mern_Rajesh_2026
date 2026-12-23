@@ -3,7 +3,6 @@
 
 Node.js File System / Crud
 
-
 1) Read
 fs.readFile(fileName [,options], callback)
 var data = fs.readFileSync('dummyfile.txt', 'utf8');

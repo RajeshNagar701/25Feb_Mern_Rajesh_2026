@@ -11,15 +11,14 @@ var http = require('http');
 var fs = require('fs');
 
 
-http.createServer(function (req, res) {
+http.createServer(function (req, resp) {
 	
-	fs.readFile('TextFile.txt','utf8', function (err, data) 
+	fs.readFile('TextFile.txt','utf8', function (err, res) 
 	{
-		res.writeHead(200, {'Content-Type': 'text/html'});
-		res.write("<h1>"+ data +"</h1>");
-		return res.end();
-	})
+		resp.writeHead(200, { 'Content-Type': 'text/html' });
+		resp.write(`<h1> ${res} </h1>`);
+	});
 	
-}).listen(8080);	
+}).listen(3000);	
 
 

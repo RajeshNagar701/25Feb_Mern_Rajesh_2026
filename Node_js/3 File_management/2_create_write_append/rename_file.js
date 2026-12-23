@@ -9,7 +9,7 @@ The fs.rename() method renames the specified file:
 
 var fs = require('fs');
 
-fs.rename('myoldname.txt', 'myrenamedfile.txt', function (err) {
+fs.rename('adeeba.txt', 'newadeeba.txt', function (err) {
   if (err) throw err;
   console.log('File Renamed!');
 });

@@ -9,11 +9,12 @@ Let's see some of the common I/O operation examples using fs module.
 
 Common use for the File System module:
 
-Read files
-Create files
-Update files
-Delete files
-Rename files
+open           open
+Read files     readFile
+Create files   open
+Update files   writeFile /appendFile
+Delete files   
+Rename files   rename
 
 Reading File
 
